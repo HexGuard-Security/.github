@@ -59,10 +59,6 @@ A credit-card-sized multi-tool for radio and hardware exploration, designed at H
 | [`hexguard`](https://github.com/HexGuard-Security/hexguard) | Source code for [hexguard.net](https://hexguard.net) |
 | [`hexguard-brand`](https://github.com/HexGuard-Security/hexguard-brand) | HEXGUARD logos, favicons, social images, guidelines and design tokens |
 
-## Brand
-
-Both marks are cut from the same flat-topped hexagon: an H for HEXGUARD, a torii gate for HWDOJO. Logos and usage rules are in the brand repos above. They're published for reference and are not open source.
-
 ## Responsible disclosure
 
 Found a security issue in hwdojo.com or anything we publish? Please report it privately through [hwdojo.com/contact](https://hwdojo.com/contact) rather than opening a public issue.
